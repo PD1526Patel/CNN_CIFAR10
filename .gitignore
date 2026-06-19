@@ -1,0 +1,16 @@
+# Ignore CIFAR-10 data files
+data/
+
+# Ignore Python caches and checkpoints
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
